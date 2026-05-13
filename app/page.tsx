@@ -14,7 +14,7 @@ export default function Home() {
         <Projects />
         <Contact />
       </main>
-      <footer className="py-8 px-6 text-center text-xs text-zinc-600 border-t border-zinc-800/50">
+      <footer className="py-8 px-6 text-center text-xs text-zinc-400 border-t border-zinc-200">
         <p>© {new Date().getFullYear()} Michael Ebelle</p>
       </footer>
     </>
