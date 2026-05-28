@@ -7,7 +7,6 @@ export default function Nav() {
           <a href="#about" className="hover:text-zinc-900 transition-colors">About</a>
           <a href="#projects" className="hover:text-zinc-900 transition-colors">Projects</a>
           <a href="#contact" className="hover:text-zinc-900 transition-colors">Contact</a>
-          <a href="/challenge" className="hover:text-zinc-900 transition-colors">Challenge</a>
         </div>
       </div>
     </nav>
